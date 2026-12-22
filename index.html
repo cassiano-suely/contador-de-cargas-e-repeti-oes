@@ -1,1 +1,76 @@
 <!DOCTYPE html>
+<html lanng="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+        <meta name="apple-mobile-web-app-title" content="Cargas">
+        <title>Registro de Cargas</title>
+        <style>
+            * {
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            }
+            body {
+                margin: 0;
+                padding: 20px 15px;
+                background-color: #0f1115;
+                color: #ffffff;
+                display: flex;
+                justify-content: center;
+            }
+            .app {
+                width: 100%;
+                max-width: 400px;
+            }
+            .titulo {
+                font-size: 14px;
+                text-transform: uppercase;
+                letter-spacing: 2px;
+                color: #8b949e;
+                text-align: center;
+                margin-bottom: 18px;
+            }
+            .card-form {
+                background-color: #181b22;
+                padding: 18px;
+                border-radius: 18px;
+                border: 1px solid #262a35;
+                margin-bottom: 20px;
+            }
+            input {
+                width: 100%;
+                height: 46px;
+                border-radius: 10px;
+                border: 1px solid #2d3340;
+                background-color: #12141a;
+                color: #ffffff;
+                font-size: 16px;
+                padding: 0 12px;
+                margin-bottom: 10px;
+                outline: none;
+            }
+            input:focus {
+                border-color: #38bdf8;
+            }
+            .linha-numeros {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 10px;
+            }
+            .btn-salvar {
+                width: 100%;
+                height: 50px;
+                border-radius: 12px;
+                border: none;
+                background-color: #38bdf8;
+                color: #0a0c0e;
+                font-size: 16px;
+                font-weight: 700;
+                cursor: pointer;
+                touch-action: manipulation;
+            }
+            .btn-salvar:active {
+                opacity: 0.8;
+            }
