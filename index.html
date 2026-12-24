@@ -127,4 +127,35 @@
             <body>
 
                 <div class="app">
-                    
+                    <div class="titulo">Registro de Cargas</div>
+
+                    <div class="card-form">
+                        <input type="text" id="exercicio" placeholder="Exercício (ex: Supino Inclinado)">
+                        <div class="linha-numeros">
+                            <input type="number" id="cargas" placeholder="Cargas (kg)" inputmode="decimal">
+                            <input type="number" id="reps" placeholder="Repetições" inputmode="numeric">
+                        </div>
+                        <button class="btn-salvar" type="button" onclick="adicionarRegistro()">Salvar</button>
+                    </div>
+
+                        <div id="listaTreinos" class="lista"></div>
+                    </div>
+
+                    <script>
+                        //Carrega a lista salva ou começa com uma lista vazia []
+                        let registros = JSON.parse(localStorage.getItem('meus_treinos')) || [];
+
+                        function salvarNoCelular() {
+                            localStorage.setItem('meus_treinos', JSON.stringify(registros));
+                        }
+                        function adicionarRegistro() {
+                            const exercicio = document.getElementById('exercicio').value.trim();
+                            const carga = document.getElementById('carga').value;
+                            const reps = document.getElementById('reps').value;
+
+                            if (!exercicio || !carga || !reps) {
+                                alert('Preencha o exercicio, a carga e as repetições!');
+                                return;
+                            }
+                            const hoje = new Date().toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit'});
+                            
