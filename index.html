@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lanng="pt-br">
+<html lang="pt-br">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
@@ -132,7 +132,7 @@
                     <div class="card-form">
                         <input type="text" id="exercicio" placeholder="Exercício (ex: Supino Inclinado)">
                         <div class="linha-numeros">
-                            <input type="number" id="cargas" placeholder="Cargas (kg)" inputmode="decimal">
+                            <input type="number" id="carga" placeholder="Cargas (kg)" inputmode="decimal">
                             <input type="number" id="reps" placeholder="Repetições" inputmode="numeric">
                         </div>
                         <button class="btn-salvar" type="button" onclick="adicionarRegistro()">Salvar</button>
@@ -172,7 +172,7 @@
                             desenharLista();
 
                             // Limpa os campos para o próximo
-                            document,getElementById('exercicio').value = '';
+                            document.getElementById('exercicio').value = '';
                             document.getElementById('carga').value = '';
                             document.getElementById('reps').value = '';
                         }
@@ -192,4 +192,22 @@
                                 return;
                             }
 
+                            registros.forEach(item => {
+                                container.innerHTML += `
+                                <div class="item-treino">
+                                    <div class="info-exercicio">
+                                        <h3>${item.nome}</h3>
+                                        <p>${item.peso} kg • ${item.repeticoes} reps</p>
+                                        <span>Registrado em ${item.data}</span>
+                                        </div>
+                                        <button class="btn-apagar" onclick="apagarRegistro(${item.id})">X</button>
+                                        </div>
+                                        `;
+                                    });
+                                }
+                                //desenha a lista assim que abre o app
+                                desenharLista();
+                                </script>
+                                </body>
+                                </html>
                             
